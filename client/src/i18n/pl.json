@@ -1,0 +1,167 @@
+{
+  "nav": {
+    "home": "Strona Główna",
+    "products": "Produkty",
+    "catalog": "Katalog",
+    "about": "O Nas",
+    "contact": "Kontakt",
+    "blog": "Blog",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Tradycyjne Wędzone Ryby",
+    "subtitle": "Tworzone z pasją przy użyciu sprawdzonych technik wędzenia przekazywanych z pokolenia na pokolenie",
+    "cta": "Odkryj Nasze Produkty",
+    "badge": "Najwyższa Jakość",
+    "contactUs": "Kontakt"
+  },
+  "products": {
+    "title": "Nasza Ekskluzywna Oferta",
+    "subtitle": "Każdy produkt jest starannie wędzony tradycyjnymi metodami, aby dostarczyć Ci najlepsze smaki",
+    "items": {
+      "snacki": {
+        "name": "Snacki z Łososia i Pstrąga",
+        "description": "Premium suszone przekąski z łososia i pstrąga, idealne jako zdrowa, bogata w białko przekąska"
+      },
+      "salceson": {
+        "name": "Salceson Rybny",
+        "description": "Tradycyjny polski salceson rybny z premium łososia i ziół, regionalny przysmak"
+      },
+      "wegorz": {
+        "name": "Wędzony Węgorz",
+        "description": "Premium wędzony węgorz z bogatym, maślanym mięsem i złocistobrązową skórką"
+      },
+      "szynka": {
+        "name": "Szynka Rybna",
+        "description": "Rzemieślnicza szynka rybna obtoczona w aromatycznych przyprawach, krojona cienko do eleganckiego podania"
+      },
+      "pstrag": {
+        "name": "Pstrąg Dzwonka",
+        "description": "Świeży pstrąg tęczowy krojony w piękne dzwonka i tradycyjnie wędzony do perfekcji"
+      },
+      "marlin": {
+        "name": "Marlin Wędzony na Zimno",
+        "description": "Egzotyczna polędwica marlina wędzona na zimno tradycyjnymi metodami, rzadki premium przysmak"
+      }
+    }
+  },
+  "catalog": {
+    "title": "Katalog Produktów",
+    "subtitle": "Przeglądaj naszą pełną ofertę premium wędzonych ryb",
+    "searchPlaceholder": "Szukaj produktów...",
+    "allCategories": "Wszystkie Kategorie",
+    "clearFilters": "Wyczyść",
+    "activeFilters": "Aktywne filtry",
+    "noProducts": "Nie znaleziono produktów spełniających kryteria",
+    "resetFilters": "Zresetuj Filtry",
+    "showing": "Wyświetlanie {{count}} produktów",
+    "featured": "Polecane",
+    "categories": {
+      "all": "Wszystkie Produkty",
+      "snacki": "Suszone Snacki",
+      "garmazerka": "Garmażerka",
+      "wedzone": "Wędzone Ryby",
+      "suszone": "Suszone Ryby"
+    }
+  },
+  "about": {
+    "title": "Nasze Dziedzictwo",
+    "subtitle": "Spuścizna Rzemiosła",
+    "story": "Od ponad trzech pokoleń nasza rodzina poświęca się sztuce wędzenia ryb. To, co zaczęło się jako mała wędzarnia na bałtyckim wybrzeżu, przerodziło się w pasję, którą dzielimy z miłośnikami jedzenia na całym świecie.",
+    "tradition": "Wierzymy w honorowanie sprawdzonych metod, które uczyniły wędzone ryby cennym przysmakiem. Każdy filet jest ręcznie wybierany, starannie przygotowywany i powoli wędzony przy użyciu lokalnie pozyskiwanego drewna.",
+    "quality": "Jakość to dla nas nie tylko standard—to nasza spuścizna. Od krystalicznie czystych wód, z których pochodzą nasze ryby, po finalny produkt na Twoim stole, utrzymujemy niezachwiane zaangażowanie w doskonałość.",
+    "badges": {
+      "established": "Zał. 1952",
+      "artisan": "Rzemieślnicze",
+      "sustainable": "Zrównoważone"
+    }
+  },
+  "contact": {
+    "title": "Skontaktuj się",
+    "subtitle": "Masz pytania dotyczące naszych produktów lub chcesz złożyć zamówienie? Chętnie Cię wysłuchamy.",
+    "form": {
+      "name": "Twoje Imię",
+      "namePlaceholder": "Wpisz swoje pełne imię",
+      "email": "Adres Email",
+      "emailPlaceholder": "twoj@email.com",
+      "message": "Twoja Wiadomość",
+      "messagePlaceholder": "Powiedz nam, co masz na myśli...",
+      "submit": "Wyślij Wiadomość",
+      "sending": "Wysyłanie..."
+    },
+    "success": "Dziękujemy! Twoja wiadomość została wysłana pomyślnie. Odpowiemy wkrótce.",
+    "error": "Coś poszło nie tak. Spróbuj ponownie później.",
+    "info": {
+      "response": "Zazwyczaj odpowiadamy w ciągu 24 godzin",
+      "phone": "+48 123 456 789",
+      "email": "hello@smokedfish.com",
+      "address": "ul. Portowa 123, Wybrzeże Bałtyckie"
+    }
+  },
+  "blog": {
+    "title": "Nasz Blog",
+    "subtitle": "Historie, przepisy i wskazówki z naszej wędzarni",
+    "readMore": "Czytaj Więcej",
+    "noPosts": "Brak wpisów na blogu. Wróć wkrótce!",
+    "backToBlog": "Wróć do Bloga",
+    "publishedOn": "Opublikowano"
+  },
+  "admin": {
+    "title": "Panel Administratora",
+    "messages": {
+      "title": "Wiadomości Kontaktowe",
+      "noMessages": "Brak wiadomości",
+      "status": {
+        "unread": "Nieprzeczytane",
+        "read": "Przeczytane",
+        "replied": "Odpowiedziano"
+      },
+      "markAs": "Oznacz jako",
+      "delete": "Usuń",
+      "confirmDelete": "Czy na pewno chcesz usunąć tę wiadomość?"
+    },
+    "stats": {
+      "total": "Wszystkie Wiadomości",
+      "unread": "Nieprzeczytane",
+      "today": "Dzisiaj"
+    }
+  },
+  "sourcing": {
+    "title": "Niezawodne pozyskiwanie ryb słodkowodnych z Kanady do Polski",
+    "subtitle": "Z Wielkich Jezior Kanady do lokalnych hodowli i Mazur",
+    "tooltip": "Ryby pozyskiwane z Wielkich Jezior Kanady",
+    "distributionTooltip": "Dystrybucja do Mazur i lokalnych hodowli",
+    "trustSignal": "Pozyskiwanie zgodne z UE i logistyka chłodnicza",
+    "cta": "Skontaktuj się z nami",
+    "legend": {
+      "greatLakes": "Wielkie Jeziora",
+      "poland": "Polska",
+      "mazury": "Jeziora Mazurskie"
+    },
+    "labels": {
+      "superior": "Górne",
+      "michigan": "Michigan",
+      "huron": "Huron",
+      "erie": "Erie",
+      "ontario": "Ontario",
+      "mazury": "Mazury"
+    }
+  },
+  "location": {
+    "title": "Nasza Lokalizacja",
+    "subtitle": "Odwiedź naszą wędzarnię"
+  },
+  "footer": {
+    "tagline": "Dostarczamy najlepsze wędzone ryby na Twój stół od 1952 roku",
+    "quickLinks": "Szybkie Linki",
+    "connect": "Połącz się z Nami",
+    "newsletter": {
+      "title": "Bądź na bieżąco",
+      "placeholder": "Wpisz swój email",
+      "button": "Subskrybuj"
+    },
+    "copyright": "Wszelkie prawa zastrzeżone.",
+    "privacy": "Polityka Prywatności",
+    "terms": "Regulamin"
+  }
+}

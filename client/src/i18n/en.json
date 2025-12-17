@@ -1,0 +1,167 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "catalog": "Catalog",
+    "about": "About",
+    "contact": "Contact",
+    "blog": "Blog",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Traditional Smoked Fish",
+    "subtitle": "Crafted with passion using time-honored smoking techniques passed down through generations",
+    "cta": "Explore Our Products",
+    "badge": "Premium Quality",
+    "contactUs": "Contact Us"
+  },
+  "products": {
+    "title": "Our Premium Selection",
+    "subtitle": "Each product is carefully smoked using traditional methods to bring you the finest flavors",
+    "items": {
+      "snacki": {
+        "name": "Salmon & Trout Snacks",
+        "description": "Premium dried salmon and trout snacks, perfect for a healthy protein-rich treat"
+      },
+      "salceson": {
+        "name": "Fish Salceson",
+        "description": "Traditional Polish fish headcheese made with premium salmon and herbs, a regional delicacy"
+      },
+      "wegorz": {
+        "name": "Smoked Eel",
+        "description": "Premium whole smoked eel with rich, buttery flesh and golden-brown skin"
+      },
+      "szynka": {
+        "name": "Fish Ham",
+        "description": "Artisan fish ham coated in aromatic spices, sliced thin for elegant serving"
+      },
+      "pstrag": {
+        "name": "Smoked Trout Steaks",
+        "description": "Fresh rainbow trout cut into beautiful steaks and traditionally smoked to perfection"
+      },
+      "marlin": {
+        "name": "Cold Smoked Marlin",
+        "description": "Exotic marlin loin cold-smoked using traditional methods, a rare premium delicacy"
+      }
+    }
+  },
+  "catalog": {
+    "title": "Product Catalog",
+    "subtitle": "Browse our complete selection of premium smoked fish products",
+    "searchPlaceholder": "Search products...",
+    "allCategories": "All Categories",
+    "clearFilters": "Clear",
+    "activeFilters": "Active filters",
+    "noProducts": "No products found matching your criteria",
+    "resetFilters": "Reset Filters",
+    "showing": "Showing {{count}} products",
+    "featured": "Featured",
+    "categories": {
+      "all": "All Products",
+      "snacki": "Dried Snacks",
+      "garmazerka": "Delicatessen",
+      "wedzone": "Smoked Fish",
+      "suszone": "Dried Fish"
+    }
+  },
+  "about": {
+    "title": "Our Heritage",
+    "subtitle": "A Legacy of Craftsmanship",
+    "story": "For over three generations, our family has been dedicated to the art of smoking fish. What started as a small smokehouse on the Baltic coast has grown into a passion that we share with food lovers around the world.",
+    "tradition": "We believe in honoring the time-tested methods that have made smoked fish a cherished delicacy. Each fillet is hand-selected, carefully prepared, and slowly smoked using locally sourced hardwoods.",
+    "quality": "Quality is not just a standard for us—it's our legacy. From the pristine waters where our fish are sourced to the final product on your table, we maintain unwavering commitment to excellence.",
+    "badges": {
+      "established": "Est. 1952",
+      "artisan": "Artisan Crafted",
+      "sustainable": "Sustainably Sourced"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions about our products or want to place an order? We'd love to hear from you.",
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "message": "Your Message",
+      "messagePlaceholder": "Tell us what's on your mind...",
+      "submit": "Send Message",
+      "sending": "Sending..."
+    },
+    "success": "Thank you! Your message has been sent successfully. We'll get back to you soon.",
+    "error": "Something went wrong. Please try again later.",
+    "info": {
+      "response": "We typically respond within 24 hours",
+      "phone": "+48 123 456 789",
+      "email": "hello@smokedfish.com",
+      "address": "123 Harbor Lane, Baltic Coast"
+    }
+  },
+  "blog": {
+    "title": "Our Blog",
+    "subtitle": "Stories, recipes, and insights from our smokehouse",
+    "readMore": "Read More",
+    "noPosts": "No blog posts yet. Check back soon!",
+    "backToBlog": "Back to Blog",
+    "publishedOn": "Published on"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "messages": {
+      "title": "Contact Messages",
+      "noMessages": "No messages yet",
+      "status": {
+        "unread": "Unread",
+        "read": "Read",
+        "replied": "Replied"
+      },
+      "markAs": "Mark as",
+      "delete": "Delete",
+      "confirmDelete": "Are you sure you want to delete this message?"
+    },
+    "stats": {
+      "total": "Total Messages",
+      "unread": "Unread",
+      "today": "Today"
+    }
+  },
+  "sourcing": {
+    "title": "Reliable freshwater fish sourcing from Canada to Poland",
+    "subtitle": "From Canada's Great Lakes to local farms and the Masurian Lakes",
+    "tooltip": "Fish sourced from Canada's Great Lakes",
+    "distributionTooltip": "Distribution to Masurian Lakes and local farms",
+    "trustSignal": "EU-compliant sourcing and cold-chain logistics",
+    "cta": "Contact our sourcing team",
+    "legend": {
+      "greatLakes": "Great Lakes",
+      "poland": "Poland",
+      "mazury": "Masurian Lakes"
+    },
+    "labels": {
+      "superior": "Superior",
+      "michigan": "Michigan",
+      "huron": "Huron",
+      "erie": "Erie",
+      "ontario": "Ontario",
+      "mazury": "Mazury"
+    }
+  },
+  "location": {
+    "title": "Our Location",
+    "subtitle": "Visit our smokehouse"
+  },
+  "footer": {
+    "tagline": "Bringing the finest smoked fish to your table since 1952",
+    "quickLinks": "Quick Links",
+    "connect": "Connect With Us",
+    "newsletter": {
+      "title": "Stay Updated",
+      "placeholder": "Enter your email",
+      "button": "Subscribe"
+    },
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
